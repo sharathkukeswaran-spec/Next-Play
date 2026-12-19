@@ -1,6 +1,10 @@
 # NextPlay Task Board
 
-A polished Supabase-backed Kanban board for the Next Play Games software development assessment.
+A polished, full-stack Kanban task board built for the Next Play Games software development assessment. The app lets a guest create and manage tasks across To Do, In Progress, In Review, and Done columns, while Supabase stores tasks securely and keeps each guest user's board private.
+
+## AI-assisted development
+
+I used AI as a development assistant to accelerate scaffolding, suggest implementation patterns, draft the Supabase schema and documentation, and troubleshoot build issues. I reviewed, tested, and adjusted the implementation, including the board interactions, RLS setup, and configuration. AI supported the development process, but it did not replace my own technical decisions or responsibility for the final product.
 
 ## Features
 
